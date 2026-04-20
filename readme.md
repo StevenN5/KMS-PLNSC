@@ -1,130 +1,172 @@
-📌 README — Knowledge Management System (KMS) PLN Suku Cadang
+# Knowledge Management System (KMS) PLN Suku Cadang
 
-Dokumentasi lengkap, profesional, dan terstruktur.
+Dokumentasi awal untuk project `Knowledge Management System (KMS)` PT PLN Suku Cadang.
 
-✨ Knowledge Management System (KMS)
+Versi: `1.0.0`  
+Developer: `Steven Nehemia Aritonang (Magang)`  
+Departemen: `Perencanaan dan Pengembangan Bisnis (Renbis) - IT`  
+Kategori Produk: `Internal Corporate Software`
 
-Versi: 1.0.0
-Developer: Steven Nehemia Aritonang (Magang)
-Departemen: Perencanaan dan Pengembangan Bisnis (Renbis) - IT
-Kategori Produk: Internal Corporate Software
-
-📘 Ringkasan Sistem
+## Ringkasan Sistem
 
 Knowledge Management System (KMS) adalah platform internal perusahaan untuk:
 
-- Manajemen dokumen terpusat (repository)
-- Pelatihan & asesmen karyawan (exam module)
-- Tracking aktivitas (view, download, exam)
-- Kontrol akses & compliance
-- AI-based document processing (text extraction + embedding)
-- Peningkatan performa tim melalui knowledge intelligence
+- Manajemen dokumen terpusat
+- Pelatihan dan asesmen karyawan
+- Tracking aktivitas pengguna
+- Kontrol akses dan compliance
+- AI-based document processing
+- Knowledge intelligence untuk peningkatan performa tim
 
-KMS menggabungkan elemen dari:
+KMS menggabungkan konsep:
 
-- DMS (Document Management System)
-- LMS (Learning Management System)
+- Document Management System (DMS)
+- Learning Management System (LMS)
 - Enterprise Search / Knowledge Base
 
-Compliance Monitoring
+## Tampilan Aplikasi
 
-Platform ini dibangun untuk organisasi modern yang membutuhkan governance, distribusi pengetahuan, dan evaluasi kapabilitas tim secara real-time.
+Bagian ini sudah aku susun memakai gambar dari folder `images_readme/`. Kamu bisa nanti:
 
-🚀 Fitur Utama
-1. Document Repository (DMS Layer)
+- mengganti judul tiap subsection
+- menghapus gambar yang tidak dipakai
+- memindahkan urutan screenshot
+- mengganti nama file agar lebih rapi
 
-- Upload dokumen (PDF, Word, Excel, PowerPoint, Image)
-- Preview dokumen (inline preview + safe preview)
-- Kategori, metadata, filtering
-- Pencarian penuh (title, description, category, uploader)
-- Paging & sorting
-- Kontrol izin download (canDownload)
+### Landing Page
 
-Activity tracking:
+![Landing Page](./images_readme/Screenshot%202026-04-20%20092559.png)
+
+### Login
+
+![Login](./images_readme/Screenshot%202026-04-20%20092730.png)
+
+### Register
+
+![Register](./images_readme/Screenshot%202026-04-20%20092922.png)
+
+### Home / Dashboard
+
+![Home Dashboard](./images_readme/Screenshot%202026-04-20%20092936.png)
+
+### Repository Dokumen
+
+![Repository](./images_readme/Screenshot%202026-04-20%20093000.png)
+
+### Detail Dokumen
+
+![Detail Dokumen](./images_readme/Screenshot%202026-04-20%20093021.png)
+
+### Upload Dokumen
+
+![Upload Dokumen](./images_readme/Screenshot%202026-04-20%20093052.png)
+
+### Halaman Exam
+
+![Halaman Exam](./images_readme/Screenshot%202026-04-20%20093105.png)
+
+### Pengerjaan Exam
+
+![Pengerjaan Exam](./images_readme/Screenshot%202026-04-20%20093121.png)
+
+### Hasil Exam
+
+![Hasil Exam](./images_readme/Screenshot%202026-04-20%20093219.png)
+
+### History / Aktivitas
+
+![History Aktivitas](./images_readme/Screenshot%202026-04-20%20093240.png)
+
+### Profile
+
+![Profile](./images_readme/Screenshot%202026-04-20%20093310.png)
+
+### Admin Dashboard
+
+![Admin Dashboard](./images_readme/Screenshot%202026-04-20%20093337.png)
+
+### Admin User Management
+
+![Admin User Management](./images_readme/Screenshot%202026-04-20%20093415.png)
+
+### Admin / Fitur Tambahan
+
+![Admin Tambahan](./images_readme/Screenshot%202026-04-20%20093445.png)
+
+## Fitur Utama
+
+### 1. Document Repository
+
+- Upload dokumen: PDF, Word, Excel, PowerPoint, dan Image
+- Preview dokumen secara inline
+- Safe preview untuk file tertentu
+- Kategori, metadata, dan filtering
+- Pencarian berdasarkan judul, deskripsi, kategori, dan uploader
+- Pagination dan sorting
+- Kontrol izin download (`canDownload`)
+
+Aktivitas yang dilacak:
 
 - View count
 - Download count
 
-2. Knowledge Training & Exam Module (LMS Layer)
+### 2. Knowledge Training and Exam Module
 
-- Bank soal & modul ujian
+- Bank soal dan modul ujian
 - Pengerjaan ujian berbasis waktu
 - Perhitungan skor otomatis
 - Passing grade
-- Riwayat ujian (user & admin)
+- Riwayat ujian user dan admin
 - Tracking waktu pengerjaan
-- Evaluasi hasil (result page)
+- Evaluasi hasil
 
-3. Activity Tracking & Analytics
+### 3. Activity Tracking and Analytics
 
 Aktivitas yang dilacak otomatis:
 
-   Aktivitas	  Tracking	         Dampak
-View Document	     ✔	        Audit & habit analysis
-Download Document	 ✔	        Compliance & kontrol distribusi
-Exam Attempt	     ✔	        Evaluasi knowledge
-Admin Action	     ✔	        Governance
+| Aktivitas | Tracking | Dampak |
+| --- | --- | --- |
+| View Document | Ya | Audit dan analisis kebiasaan akses |
+| Download Document | Ya | Compliance dan kontrol distribusi |
+| Exam Attempt | Ya | Evaluasi knowledge |
+| Admin Action | Ya | Governance |
 
-👀 Data activity tersedia per-user dan per-admin.
+### 4. AI Processing
 
-4. AI Processing (Corporate AI Layer)
-
-- Ekstraksi teks otomatis (textContent)
-- Perhitungan wordCount
-- Embedding vector untuk future use (semantic search)
+- Ekstraksi teks otomatis (`textContent`)
+- Perhitungan `wordCount`
+- Embedding vector untuk kebutuhan semantic search
 
 Status pipeline:
 
-- pending
-- processing
-- completed
-- failed
+- `pending`
+- `processing`
+- `completed`
+- `failed`
 
-5. Access Control & Compliance
+### 5. Access Control and Compliance
 
-JWT authentication
+- JWT authentication
+- Role-based access control
+- Protected download
+- Restriction untuk dokumen sensitif
+- Audit trail aktivitas
 
-Role-based access:
+## Arsitektur Sistem
 
-Admin: full control
-User: restricted
+```text
+Frontend (React + Tailwind)
+    |
+    v
+Backend (Node.js + Express)
+    |
+    v
+Database (MongoDB)
+```
 
-Download permission per dokumen
+## Struktur Folder
 
-Restriction untuk dokumen sensitif
-
-Audit trail penuh
-
-🏗 Arsitektur Sistem
-┌────────────────────────────┐
-│    Frontend (React)        │
-│ - React + Tailwind         │
-│ - Context Auth & Activity  │
-│ - Document preview         │
-│ - Exam engine              │
-└───────────────▲────────────┘
-                │
-                ▼
-┌────────────────────────────┐
-│    Backend (Node + Express)│
-│ - REST API                 │
-│ - Document Controller      │
-│ - Exam Controller          │
-│ - AI processing pipeline   │
-└───────────────▲────────────┘
-                │
-                ▼
-┌────────────────────────────┐
-│    Database (MongoDB)      │
-│ - Documents                │
-│ - Categories               │
-│ - Users                    │
-│ - Activity Logs            │
-│ - Exams / Attempts         │
-└────────────────────────────┘
-
-🧩 Struktur Folder (Developer-Friendly)
-
+```text
 /backend
   /controllers
   /models
@@ -139,94 +181,107 @@ Audit trail penuh
     /contexts
     /api
     /utils
+```
 
-⚙ Teknologi yang Digunakan
+## Teknologi yang Digunakan
 
-Frontend
+### Frontend
+
 - React.js
 - TailwindCSS
 - React Router
 - Context API
 
-Backend
+### Backend
+
 - Node.js
 - Express.js
 - MongoDB + Mongoose
-- Multer (file upload)
+- Multer
 - JWT Authentication
 - AI Processing
-- Text extraction (custom pipeline)
-- Embedding vector store (compatible with LLM search)
 
-🔐 Keamanan
+## Keamanan
 
 - Token-based authentication
 - Protected download URLs
 - Role-based access control
 - Server-side file path validation
 - Prevent unsafe preview injection
-- Download permission gating (canDownload)
+- Download permission gating
 
-📂 Fitur Penyaringan (Filtering System)
+## Filtering System
 
 - Category
 - Department
 - Document type
 - Status
-- Period (Semester-based)
+- Period
 - Keyword search
 - Multi-filter stacking
-- Auto-pagination (12 docs per page)
+- Auto-pagination
 
-📊 Fitur Dashboard & Reporting (Admin)
+## Dashboard and Reporting
 
 - Total dokumen
-- Total views / downloads
+- Total views dan downloads
 - Aktivitas pengguna
 - Riwayat ujian
 - Distribusi kategori
 
-🧪 Testing
+## Testing
 
-- Unit testing (suggested: Jest)
+- Unit testing
 - Integration testing
-- API test via Postman / Insomnia
+- API testing via Postman / Insomnia
 
-📦 Build & Deploy
-Development
+## Build and Deploy
+
+### Development
+
+```bash
 npm install
 npm run dev
+```
 
-Production Build
+### Production
+
+```bash
 npm run build
 pm2 start server.js
+```
 
-Environment Variables
+### Environment Variables
+
+```env
 REACT_APP_API_URL=http://your-server/api
 JWT_SECRET=xxxxx
 MONGO_URI=mongodb+srv://...
+```
 
-👥 User Roles
+## User Roles
 
-Admin:
+### Admin
+
 - Upload, edit, delete document
 - Manage categories
-- Lihat seluruh activity & exam history
-- Akses dashboard
+- Melihat seluruh activity dan exam history
+- Akses dashboard admin
 
-User:
-- Lihat dokumen sesuai izin
-- Preview online
+### User
+
+- Melihat dokumen sesuai izin
+- Preview dokumen
 - Mengikuti ujian
-- Lihat riwayat pribadi
-- Tidak bisa download jika canDownload = false
+- Melihat riwayat pribadi
+- Tidak bisa download jika `canDownload = false`
 
-🧭 Roadmap Versi Berikutnya
+## Roadmap
 
-[ ] Versioning dokumen
-[ ] Approval workflow
-[ ] Single Sign-On (SSO / OAuth2)
-[ ] Semantic search (AI vector search)
-[ ] Document summarization
-[ ] Notification engine
-[ ] Multi-language support
+- [ ] Versioning dokumen
+- [ ] Approval workflow
+- [ ] Single Sign-On (SSO / OAuth2)
+- [ ] Semantic search
+- [ ] Document summarization
+- [ ] Notification engine
+- [ ] Multi-language support
