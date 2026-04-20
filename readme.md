@@ -10,7 +10,7 @@ Kategori Produk: `Internal Corporate Software`
 ## Daftar Isi
 
 - [Ringkasan Sistem](#ringkasan-sistem)
-- [Alur Penggunaan Aplikasi](#alur-penggunaan-aplikasi)
+- [Alur Penggunaan Admin](#alur-penggunaan-admin)
 - [Tampilan Aplikasi](#tampilan-aplikasi)
 - [Fitur Utama](#fitur-utama)
 - [Arsitektur Sistem](#arsitektur-sistem)
@@ -41,24 +41,13 @@ KMS menggabungkan konsep:
 - Learning Management System (LMS)
 - Enterprise Search / Knowledge Base
 
-## Alur Penggunaan Aplikasi
-
-Secara umum, alur penggunaan KMS dibagi menjadi dua:
-
-### Alur User
-
-1. User membuka landing page aplikasi.
-2. User melakukan registrasi atau login ke sistem.
-3. Setelah berhasil masuk, user diarahkan ke homepage utama.
-4. User dapat menjelajahi repository dokumen, mengunggah dokumen, dan melihat riwayat aktivitas.
-5. User juga dapat mengikuti exam, mengerjakan soal, dan melihat hasil exam.
-
-### Alur Admin
+## Alur Penggunaan Admin
 
 1. Admin login ke sistem menggunakan akun administrator.
-2. Admin masuk ke dashboard untuk memantau statistik aplikasi.
-3. Admin dapat mengelola user, kategori, divisi, dokumen, dan exam.
-4. Admin juga dapat memonitor aktivitas dan attempt user sebagai bahan evaluasi.
+2. Admin masuk ke dashboard utama untuk memantau statistik sistem.
+3. Admin mengelola user, kategori, divisi, dokumen, dan bank soal.
+4. Admin memonitor aktivitas pengguna serta attempt exam.
+5. Admin menggunakan insight tersebut untuk mendukung kontrol akses, evaluasi, dan knowledge governance.
 
 ## Tampilan Aplikasi
 
@@ -76,59 +65,13 @@ Secara umum, alur penggunaan KMS dibagi menjadi dua:
 
 ![Register](<./images_readme/register.png>)
 
-### Alur User
+### Dashboard Utama
 
-### Homepage Setelah Login
+![Dashboard Utama](<./images_readme/homepage fitur.png>)
 
-![Homepage User](<./images_readme/homepage fitur.png>)
+### Statistik Sistem
 
-### Repository Dokumen
-
-![Repository Dokumen](<./images_readme/repositori fitur.png>)
-
-### Upload Dokumen
-
-![Upload Dokumen](<./images_readme/upload doc.png>)
-
-### Riwayat Aktivitas
-
-![Riwayat Aktivitas](<./images_readme/history fitur.png>)
-
-### Activity Monitoring
-
-![Activity Monitoring](<./images_readme/activ monitoring.png>)
-
-### Alur Exam
-
-### Halaman Fitur Exam
-
-![Fitur Exam](<./images_readme/exam fitur.png>)
-
-### Daftar / Persiapan Exam
-
-![Exam 1](<./images_readme/exam 1.png>)
-
-### Pengerjaan Exam
-
-![Exam 2](<./images_readme/exam 2.png>)
-
-### Navigasi / Progress Exam
-
-![Exam 3](<./images_readme/exam 3.png>)
-
-### Hasil Exam
-
-![Exam 4](<./images_readme/exam 4.png>)
-
-### Riwayat Attempt User
-
-![User Attempt](<./images_readme/user attemp.png>)
-
-### Alur Admin
-
-### Dashboard Statistik
-
-![Dashboard Statistik](<./images_readme/statistic.png>)
+![Statistik Sistem](<./images_readme/statistic.png>)
 
 ### Manajemen User
 
@@ -141,6 +84,46 @@ Secara umum, alur penggunaan KMS dibagi menjadi dua:
 ### Manajemen Divisi
 
 ![Manage Division](<./images_readme/manage division.png>)
+
+### Repository Dokumen
+
+![Repository Dokumen](<./images_readme/repositori fitur.png>)
+
+### Upload Dokumen
+
+![Upload Dokumen](<./images_readme/upload doc.png>)
+
+### Monitoring Aktivitas
+
+![Activity Monitoring](<./images_readme/activ monitoring.png>)
+
+### Riwayat Aktivitas
+
+![Riwayat Aktivitas](<./images_readme/history fitur.png>)
+
+### Fitur Exam
+
+![Fitur Exam](<./images_readme/exam fitur.png>)
+
+### Pengelolaan dan Monitoring Exam
+
+![Exam 1](<./images_readme/exam 1.png>)
+
+### Proses Exam
+
+![Exam 2](<./images_readme/exam 2.png>)
+
+### Progress dan Navigasi Exam
+
+![Exam 3](<./images_readme/exam 3.png>)
+
+### Hasil Exam
+
+![Exam 4](<./images_readme/exam 4.png>)
+
+### Monitoring Attempt User
+
+![User Attempt](<./images_readme/user attemp.png>)
 
 ## Fitur Utama
 
