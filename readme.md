@@ -7,6 +7,23 @@ Developer: `Steven Nehemia Aritonang (Magang)`
 Departemen: `Perencanaan dan Pengembangan Bisnis (Renbis) - IT`  
 Kategori Produk: `Internal Corporate Software`
 
+## Daftar Isi
+
+- [Ringkasan Sistem](#ringkasan-sistem)
+- [Alur Penggunaan Aplikasi](#alur-penggunaan-aplikasi)
+- [Tampilan Aplikasi](#tampilan-aplikasi)
+- [Fitur Utama](#fitur-utama)
+- [Arsitektur Sistem](#arsitektur-sistem)
+- [Struktur Folder](#struktur-folder)
+- [Teknologi yang Digunakan](#teknologi-yang-digunakan)
+- [Keamanan](#keamanan)
+- [Filtering System](#filtering-system)
+- [Dashboard and Reporting](#dashboard-and-reporting)
+- [Testing](#testing)
+- [Build and Deploy](#build-and-deploy)
+- [User Roles](#user-roles)
+- [Roadmap](#roadmap)
+
 ## Ringkasan Sistem
 
 Knowledge Management System (KMS) adalah platform internal perusahaan untuk:
@@ -24,74 +41,106 @@ KMS menggabungkan konsep:
 - Learning Management System (LMS)
 - Enterprise Search / Knowledge Base
 
+## Alur Penggunaan Aplikasi
+
+Secara umum, alur penggunaan KMS dibagi menjadi dua:
+
+### Alur User
+
+1. User membuka landing page aplikasi.
+2. User melakukan registrasi atau login ke sistem.
+3. Setelah berhasil masuk, user diarahkan ke homepage utama.
+4. User dapat menjelajahi repository dokumen, mengunggah dokumen, dan melihat riwayat aktivitas.
+5. User juga dapat mengikuti exam, mengerjakan soal, dan melihat hasil exam.
+
+### Alur Admin
+
+1. Admin login ke sistem menggunakan akun administrator.
+2. Admin masuk ke dashboard untuk memantau statistik aplikasi.
+3. Admin dapat mengelola user, kategori, divisi, dokumen, dan exam.
+4. Admin juga dapat memonitor aktivitas dan attempt user sebagai bahan evaluasi.
+
 ## Tampilan Aplikasi
 
-Bagian ini sudah aku susun memakai gambar dari folder `images_readme/`. Kamu bisa nanti:
-
-- mengganti judul tiap subsection
-- menghapus gambar yang tidak dipakai
-- memindahkan urutan screenshot
-- mengganti nama file agar lebih rapi
+### Akses Awal
 
 ### Landing Page
 
-![Landing Page](./images_readme/Screenshot%202026-04-20%20092559.png)
+![Landing Page](<./images_readme/homepage fitur.png>)
 
 ### Login
 
-![Login](./images_readme/Screenshot%202026-04-20%20092730.png)
+![Login](<./images_readme/login fitur.png>)
 
 ### Register
 
-![Register](./images_readme/Screenshot%202026-04-20%20092922.png)
+![Register](<./images_readme/register.png>)
 
-### Home / Dashboard
+### Alur User
 
-![Home Dashboard](./images_readme/Screenshot%202026-04-20%20092936.png)
+### Homepage Setelah Login
+
+![Homepage User](<./images_readme/homepage fitur.png>)
 
 ### Repository Dokumen
 
-![Repository](./images_readme/Screenshot%202026-04-20%20093000.png)
-
-### Detail Dokumen
-
-![Detail Dokumen](./images_readme/Screenshot%202026-04-20%20093021.png)
+![Repository Dokumen](<./images_readme/repositori fitur.png>)
 
 ### Upload Dokumen
 
-![Upload Dokumen](./images_readme/Screenshot%202026-04-20%20093052.png)
+![Upload Dokumen](<./images_readme/upload doc.png>)
 
-### Halaman Exam
+### Riwayat Aktivitas
 
-![Halaman Exam](./images_readme/Screenshot%202026-04-20%20093105.png)
+![Riwayat Aktivitas](<./images_readme/history fitur.png>)
+
+### Activity Monitoring
+
+![Activity Monitoring](<./images_readme/activ monitoring.png>)
+
+### Alur Exam
+
+### Halaman Fitur Exam
+
+![Fitur Exam](<./images_readme/exam fitur.png>)
+
+### Daftar / Persiapan Exam
+
+![Exam 1](<./images_readme/exam 1.png>)
 
 ### Pengerjaan Exam
 
-![Pengerjaan Exam](./images_readme/Screenshot%202026-04-20%20093121.png)
+![Exam 2](<./images_readme/exam 2.png>)
+
+### Navigasi / Progress Exam
+
+![Exam 3](<./images_readme/exam 3.png>)
 
 ### Hasil Exam
 
-![Hasil Exam](./images_readme/Screenshot%202026-04-20%20093219.png)
+![Exam 4](<./images_readme/exam 4.png>)
 
-### History / Aktivitas
+### Riwayat Attempt User
 
-![History Aktivitas](./images_readme/Screenshot%202026-04-20%20093240.png)
+![User Attempt](<./images_readme/user attemp.png>)
 
-### Profile
+### Alur Admin
 
-![Profile](./images_readme/Screenshot%202026-04-20%20093310.png)
+### Dashboard Statistik
 
-### Admin Dashboard
+![Dashboard Statistik](<./images_readme/statistic.png>)
 
-![Admin Dashboard](./images_readme/Screenshot%202026-04-20%20093337.png)
+### Manajemen User
 
-### Admin User Management
+![Manage User](<./images_readme/manage user.png>)
 
-![Admin User Management](./images_readme/Screenshot%202026-04-20%20093415.png)
+### Manajemen Kategori
 
-### Admin / Fitur Tambahan
+![Manage Categories](<./images_readme/manage categories.png>)
 
-![Admin Tambahan](./images_readme/Screenshot%202026-04-20%20093445.png)
+### Manajemen Divisi
+
+![Manage Division](<./images_readme/manage division.png>)
 
 ## Fitur Utama
 
@@ -241,6 +290,8 @@ Database (MongoDB)
 
 ```bash
 npm install
+cd backend && npm install
+cd ../frontend && npm install
 npm run dev
 ```
 
